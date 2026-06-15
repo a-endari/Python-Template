@@ -1,6 +1,6 @@
 # Dev / test dependencies — mirrors pyproject.toml [tool.uv.dev-dependencies].
 # Generated with: uv pip compile pyproject.toml --extra dev -o requirements-dev.txt
-pytest>=9.0.3
+pytest>=9.1.0
 pytest-cov>=7.1.0
 mypy>=2.1.0
 ruff>=0.15.17
