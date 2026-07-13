@@ -23,10 +23,10 @@ dependencies = []
 
 [project.optional-dependencies]
 dev = [
-    "pytest>=9.0.3",
+    "pytest>=9.1.1",
     "pytest-cov>=7.1.0",
-    "mypy>=2.1.0",
-    "ruff>=0.15.17",
+    "mypy>=2.2.0",
+    "ruff>=0.15.21",
     "pre-commit>=4.6.0",
 ]
 
@@ -44,10 +44,10 @@ python-template = "my_project.main:main"
 # ---------------------------------------------------------------------------
 [tool.uv]
 dev-dependencies = [
-    "pytest>=9.0.3",
+    "pytest>=9.1.1",
     "pytest-cov>=7.1.0",
-    "mypy>=2.1.0",
-    "ruff>=0.15.17",
+    "mypy>=2.2.0",
+    "ruff>=0.15.21",
     "pre-commit>=4.6.0",
 ]
 
